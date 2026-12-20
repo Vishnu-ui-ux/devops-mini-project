@@ -1,1 +1,2 @@
+APP_NAME=DevOpsProject
 ENVIRONMENT=Testing
